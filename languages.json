@@ -1,0 +1,2312 @@
+{
+  "master_library": [
+    {
+      "id": "b01",
+      "category": "Basics",
+      "english": "Hello"
+    },
+    {
+      "id": "b02",
+      "category": "Basics",
+      "english": "Goodbye"
+    },
+    {
+      "id": "b03",
+      "category": "Basics",
+      "english": "Thank you"
+    },
+    {
+      "id": "b04",
+      "category": "Basics",
+      "english": "Yes"
+    },
+    {
+      "id": "b05",
+      "category": "Basics",
+      "english": "No"
+    },
+    {
+      "id": "b06",
+      "category": "Basics",
+      "english": "Please"
+    },
+    {
+      "id": "b07",
+      "category": "Basics",
+      "english": "Excuse me"
+    },
+    {
+      "id": "b08",
+      "category": "Basics",
+      "english": "Sorry"
+    },
+    {
+      "id": "b09",
+      "category": "Basics",
+      "english": "I don't understand"
+    },
+    {
+      "id": "b10",
+      "category": "Basics",
+      "english": "Do you speak English?"
+    },
+    {
+      "id": "f01",
+      "category": "Food",
+      "english": "Water"
+    },
+    {
+      "id": "f02",
+      "category": "Food",
+      "english": "Coffee"
+    },
+    {
+      "id": "f03",
+      "category": "Food",
+      "english": "Beer"
+    },
+    {
+      "id": "f04",
+      "category": "Food",
+      "english": "Menu"
+    },
+    {
+      "id": "f05",
+      "category": "Food",
+      "english": "The bill, please"
+    },
+    {
+      "id": "f06",
+      "category": "Food",
+      "english": "Delicious"
+    },
+    {
+      "id": "f07",
+      "category": "Food",
+      "english": "Vegetarian"
+    },
+    {
+      "id": "f08",
+      "category": "Food",
+      "english": "I'm allergic to..."
+    },
+    {
+      "id": "e01",
+      "category": "Emergency",
+      "english": "Help!"
+    },
+    {
+      "id": "e02",
+      "category": "Emergency",
+      "english": "Hospital"
+    },
+    {
+      "id": "e03",
+      "category": "Emergency",
+      "english": "Police"
+    },
+    {
+      "id": "e04",
+      "category": "Emergency",
+      "english": "Doctor"
+    },
+    {
+      "id": "e05",
+      "category": "Emergency",
+      "english": "Pharmacy"
+    },
+    {
+      "id": "e06",
+      "category": "Emergency",
+      "english": "I need help"
+    },
+    {
+      "id": "e07",
+      "category": "Emergency",
+      "english": "I am lost"
+    },
+    {
+      "id": "d01",
+      "category": "Directions",
+      "english": "Where is...?"
+    },
+    {
+      "id": "d02",
+      "category": "Directions",
+      "english": "Left"
+    },
+    {
+      "id": "d03",
+      "category": "Directions",
+      "english": "Right"
+    },
+    {
+      "id": "d04",
+      "category": "Directions",
+      "english": "Straight"
+    },
+    {
+      "id": "d05",
+      "category": "Directions",
+      "english": "Bathroom"
+    },
+    {
+      "id": "d06",
+      "category": "Directions",
+      "english": "Train station"
+    },
+    {
+      "id": "d07",
+      "category": "Directions",
+      "english": "Airport"
+    },
+    {
+      "id": "d08",
+      "category": "Directions",
+      "english": "Hotel"
+    },
+    {
+      "id": "s01",
+      "category": "Shopping",
+      "english": "How much?"
+    },
+    {
+      "id": "s02",
+      "category": "Shopping",
+      "english": "Too expensive"
+    },
+    {
+      "id": "s03",
+      "category": "Shopping",
+      "english": "Cash"
+    },
+    {
+      "id": "s04",
+      "category": "Shopping",
+      "english": "Credit card"
+    },
+    {
+      "id": "s05",
+      "category": "Shopping",
+      "english": "Receipt"
+    },
+    {
+      "id": "s06",
+      "category": "Shopping",
+      "english": "Open"
+    },
+    {
+      "id": "s07",
+      "category": "Shopping",
+      "english": "Closed"
+    }
+  ],
+  "translations": {
+    "Spanish": {
+      "b01": {
+        "local": "Hola",
+        "phonetic": "OH-lah"
+      },
+      "b02": {
+        "local": "Adiós",
+        "phonetic": "ah-dee-OHS"
+      },
+      "b03": {
+        "local": "Gracias",
+        "phonetic": "GRAH-see-ahs"
+      },
+      "b04": {
+        "local": "Sí",
+        "phonetic": "see"
+      },
+      "b05": {
+        "local": "No",
+        "phonetic": "noh"
+      },
+      "b06": {
+        "local": "Por favor",
+        "phonetic": "por fah-VOR"
+      },
+      "b07": {
+        "local": "Disculpe",
+        "phonetic": "dees-KOOL-peh"
+      },
+      "b08": {
+        "local": "Lo siento",
+        "phonetic": "loh see-EN-toh"
+      },
+      "b09": {
+        "local": "No entiendo",
+        "phonetic": "noh en-tee-EN-doh"
+      },
+      "b10": {
+        "local": "¿Habla inglés?",
+        "phonetic": "AH-blah een-GLAYS"
+      },
+      "f01": {
+        "local": "Agua",
+        "phonetic": "AH-gwah"
+      },
+      "f02": {
+        "local": "Café",
+        "phonetic": "kah-FEH"
+      },
+      "f03": {
+        "local": "Cerveza",
+        "phonetic": "ser-VEH-sah"
+      },
+      "f04": {
+        "local": "Menú",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "La cuenta, por favor",
+        "phonetic": "lah KWEN-tah por fah-VOR"
+      },
+      "f06": {
+        "local": "Delicioso",
+        "phonetic": "deh-lee-see-OH-soh"
+      },
+      "f07": {
+        "local": "Vegetariano",
+        "phonetic": "veh-heh-tah-ree-AH-noh"
+      },
+      "f08": {
+        "local": "Soy alérgico a...",
+        "phonetic": "soy ah-LAIR-hee-koh ah"
+      },
+      "e01": {
+        "local": "¡Ayuda!",
+        "phonetic": "ah-YOO-dah"
+      },
+      "e02": {
+        "local": "Hospital",
+        "phonetic": "ohs-pee-TAHL"
+      },
+      "e03": {
+        "local": "Policía",
+        "phonetic": "poh-lee-SEE-ah"
+      },
+      "e04": {
+        "local": "Médico",
+        "phonetic": "MEH-dee-koh"
+      },
+      "e05": {
+        "local": "Farmacia",
+        "phonetic": "far-MAH-see-ah"
+      },
+      "e06": {
+        "local": "Necesito ayuda",
+        "phonetic": "neh-seh-SEE-toh ah-YOO-dah"
+      },
+      "e07": {
+        "local": "Estoy perdido",
+        "phonetic": "es-TOY per-DEE-doh"
+      },
+      "d01": {
+        "local": "¿Dónde está...?",
+        "phonetic": "DOHN-deh es-TAH"
+      },
+      "d02": {
+        "local": "Izquierda",
+        "phonetic": "eez-kee-AIR-dah"
+      },
+      "d03": {
+        "local": "Derecha",
+        "phonetic": "deh-REH-chah"
+      },
+      "d04": {
+        "local": "Recto",
+        "phonetic": "REK-toh"
+      },
+      "d05": {
+        "local": "Baño",
+        "phonetic": "BAH-nyoh"
+      },
+      "d06": {
+        "local": "Estación de tren",
+        "phonetic": "es-tah-see-OHN deh tren"
+      },
+      "d07": {
+        "local": "Aeropuerto",
+        "phonetic": "ah-eh-roh-PWER-toh"
+      },
+      "d08": {
+        "local": "Hotel",
+        "phonetic": "oh-TEL"
+      },
+      "s01": {
+        "local": "¿Cuánto cuesta?",
+        "phonetic": "KWAHN-toh KWES-tah"
+      },
+      "s02": {
+        "local": "Muy caro",
+        "phonetic": "mwee KAH-roh"
+      },
+      "s03": {
+        "local": "Efectivo",
+        "phonetic": "eh-fek-TEE-voh"
+      },
+      "s04": {
+        "local": "Tarjeta de crédito",
+        "phonetic": "tar-HEH-tah deh KREH-dee-toh"
+      },
+      "s05": {
+        "local": "Recibo",
+        "phonetic": "reh-SEE-boh"
+      },
+      "s06": {
+        "local": "Abierto",
+        "phonetic": "ah-bee-AIR-toh"
+      },
+      "s07": {
+        "local": "Cerrado",
+        "phonetic": "seh-RAH-doh"
+      }
+    },
+    "French": {
+      "b01": {
+        "local": "Bonjour",
+        "phonetic": "bon-ZHOOR"
+      },
+      "b02": {
+        "local": "Au revoir",
+        "phonetic": "oh ruh-VWAHR"
+      },
+      "b03": {
+        "local": "Merci",
+        "phonetic": "mair-SEE"
+      },
+      "b04": {
+        "local": "Oui",
+        "phonetic": "wee"
+      },
+      "b05": {
+        "local": "Non",
+        "phonetic": "nohn"
+      },
+      "b06": {
+        "local": "S'il vous plaît",
+        "phonetic": "seel voo PLAY"
+      },
+      "b07": {
+        "local": "Excusez-moi",
+        "phonetic": "ex-koo-zay-MWAH"
+      },
+      "b08": {
+        "local": "Pardon",
+        "phonetic": "par-DOHN"
+      },
+      "b09": {
+        "local": "Je ne comprends pas",
+        "phonetic": "zhuh nuh kom-PRAHN pah"
+      },
+      "b10": {
+        "local": "Parlez-vous anglais?",
+        "phonetic": "par-lay VOO ahn-GLAY"
+      },
+      "f01": {
+        "local": "Eau",
+        "phonetic": "oh"
+      },
+      "f02": {
+        "local": "Café",
+        "phonetic": "kah-FAY"
+      },
+      "f03": {
+        "local": "Bière",
+        "phonetic": "bee-AIR"
+      },
+      "f04": {
+        "local": "Menu",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "L'addition, s'il vous plaît",
+        "phonetic": "lah-dee-SYOHN seel voo PLAY"
+      },
+      "f06": {
+        "local": "Délicieux",
+        "phonetic": "day-lee-SYUH"
+      },
+      "f07": {
+        "local": "Végétarien",
+        "phonetic": "vay-zhay-tah-RYAN"
+      },
+      "f08": {
+        "local": "Je suis allergique à...",
+        "phonetic": "zhuh swee ah-lair-ZHEEK ah"
+      },
+      "e01": {
+        "local": "Au secours!",
+        "phonetic": "oh suh-KOOR"
+      },
+      "e02": {
+        "local": "Hôpital",
+        "phonetic": "oh-pee-TAL"
+      },
+      "e03": {
+        "local": "Police",
+        "phonetic": "poh-LEES"
+      },
+      "e04": {
+        "local": "Médecin",
+        "phonetic": "mayd-SAN"
+      },
+      "e05": {
+        "local": "Pharmacie",
+        "phonetic": "far-mah-SEE"
+      },
+      "e06": {
+        "local": "J'ai besoin d'aide",
+        "phonetic": "zhay buh-ZWAN dehd"
+      },
+      "e07": {
+        "local": "Je suis perdu",
+        "phonetic": "zhuh swee pair-DOO"
+      },
+      "d01": {
+        "local": "Où est...?",
+        "phonetic": "oo ay"
+      },
+      "d02": {
+        "local": "Gauche",
+        "phonetic": "gohsh"
+      },
+      "d03": {
+        "local": "Droite",
+        "phonetic": "drwaht"
+      },
+      "d04": {
+        "local": "Tout droit",
+        "phonetic": "too DRWAH"
+      },
+      "d05": {
+        "local": "Toilettes",
+        "phonetic": "twah-LET"
+      },
+      "d06": {
+        "local": "Gare",
+        "phonetic": "gahr"
+      },
+      "d07": {
+        "local": "Aéroport",
+        "phonetic": "ah-ay-roh-POR"
+      },
+      "d08": {
+        "local": "Hôtel",
+        "phonetic": "oh-TEL"
+      },
+      "s01": {
+        "local": "Combien?",
+        "phonetic": "kom-bee-AN"
+      },
+      "s02": {
+        "local": "Trop cher",
+        "phonetic": "troh SHARE"
+      },
+      "s03": {
+        "local": "Espèces",
+        "phonetic": "es-PES"
+      },
+      "s04": {
+        "local": "Carte de crédit",
+        "phonetic": "kart duh kray-DEE"
+      },
+      "s05": {
+        "local": "Reçu",
+        "phonetic": "ruh-SOO"
+      },
+      "s06": {
+        "local": "Ouvert",
+        "phonetic": "oo-VAIR"
+      },
+      "s07": {
+        "local": "Fermé",
+        "phonetic": "fair-MAY"
+      }
+    },
+    "Mandarin": {
+      "b01": {
+        "local": "你好",
+        "phonetic": "nee-HOW"
+      },
+      "b02": {
+        "local": "再见",
+        "phonetic": "zai-JEE-en"
+      },
+      "b03": {
+        "local": "谢谢",
+        "phonetic": "shyeh-SHYEH"
+      },
+      "b04": {
+        "local": "是",
+        "phonetic": "shuh"
+      },
+      "b05": {
+        "local": "不是",
+        "phonetic": "boo-SHUH"
+      },
+      "b06": {
+        "local": "请",
+        "phonetic": "ching"
+      },
+      "b07": {
+        "local": "对不起",
+        "phonetic": "dway-boo-CHEE"
+      },
+      "b08": {
+        "local": "抱歉",
+        "phonetic": "bow-CHYEN"
+      },
+      "b09": {
+        "local": "我听不懂",
+        "phonetic": "woh ting boo DONG"
+      },
+      "b10": {
+        "local": "你会说英语吗?",
+        "phonetic": "nee hway shwo YING-yoo mah"
+      },
+      "f01": {
+        "local": "水",
+        "phonetic": "shway"
+      },
+      "f02": {
+        "local": "咖啡",
+        "phonetic": "kah-FAY"
+      },
+      "f03": {
+        "local": "啤酒",
+        "phonetic": "pee-JYO"
+      },
+      "f04": {
+        "local": "菜单",
+        "phonetic": "tsai-DAN"
+      },
+      "f05": {
+        "local": "买单",
+        "phonetic": "my-DAN"
+      },
+      "f06": {
+        "local": "好吃",
+        "phonetic": "how-CHUH"
+      },
+      "f07": {
+        "local": "素食",
+        "phonetic": "soo-SHUH"
+      },
+      "f08": {
+        "local": "我对...过敏",
+        "phonetic": "woh dway...gwoh-MIN"
+      },
+      "e01": {
+        "local": "救命!",
+        "phonetic": "jyo-MING"
+      },
+      "e02": {
+        "local": "医院",
+        "phonetic": "ee-YWEN"
+      },
+      "e03": {
+        "local": "警察",
+        "phonetic": "jing-CHAH"
+      },
+      "e04": {
+        "local": "医生",
+        "phonetic": "ee-SHENG"
+      },
+      "e05": {
+        "local": "药店",
+        "phonetic": "yow-DYEN"
+      },
+      "e06": {
+        "local": "我需要帮助",
+        "phonetic": "woh shoo-yow bang-JOO"
+      },
+      "e07": {
+        "local": "我迷路了",
+        "phonetic": "woh mee-LOO luh"
+      },
+      "d01": {
+        "local": "...在哪里?",
+        "phonetic": "...zai NAH-lee"
+      },
+      "d02": {
+        "local": "左",
+        "phonetic": "zwoh"
+      },
+      "d03": {
+        "local": "右",
+        "phonetic": "yo"
+      },
+      "d04": {
+        "local": "直走",
+        "phonetic": "juh-ZOH"
+      },
+      "d05": {
+        "local": "洗手间",
+        "phonetic": "shee-show-JYEN"
+      },
+      "d06": {
+        "local": "火车站",
+        "phonetic": "hwoh-chuh-JAN"
+      },
+      "d07": {
+        "local": "机场",
+        "phonetic": "jee-CHANG"
+      },
+      "d08": {
+        "local": "酒店",
+        "phonetic": "jyo-DYEN"
+      },
+      "s01": {
+        "local": "多少钱?",
+        "phonetic": "dwoh-show CHYEN"
+      },
+      "s02": {
+        "local": "太贵了",
+        "phonetic": "tai GWAY luh"
+      },
+      "s03": {
+        "local": "现金",
+        "phonetic": "shyen-JIN"
+      },
+      "s04": {
+        "local": "信用卡",
+        "phonetic": "shin-yong-KAH"
+      },
+      "s05": {
+        "local": "收据",
+        "phonetic": "show-JOO"
+      },
+      "s06": {
+        "local": "营业中",
+        "phonetic": "ying-yeh-JONG"
+      },
+      "s07": {
+        "local": "关门",
+        "phonetic": "gwan-MEN"
+      }
+    },
+    "Italian": {
+      "b01": {
+        "local": "Ciao",
+        "phonetic": "chow"
+      },
+      "b02": {
+        "local": "Arrivederci",
+        "phonetic": "ah-ree-veh-DAIR-chee"
+      },
+      "b03": {
+        "local": "Grazie",
+        "phonetic": "GRAHT-see-eh"
+      },
+      "b04": {
+        "local": "Sì",
+        "phonetic": "see"
+      },
+      "b05": {
+        "local": "No",
+        "phonetic": "noh"
+      },
+      "b06": {
+        "local": "Per favore",
+        "phonetic": "pair fah-VOH-reh"
+      },
+      "b07": {
+        "local": "Mi scusi",
+        "phonetic": "mee SKOO-zee"
+      },
+      "b08": {
+        "local": "Mi dispiace",
+        "phonetic": "mee dees-pee-AH-cheh"
+      },
+      "b09": {
+        "local": "Non capisco",
+        "phonetic": "non kah-PEES-koh"
+      },
+      "b10": {
+        "local": "Parla inglese?",
+        "phonetic": "PAR-lah een-GLEH-zeh"
+      },
+      "f01": {
+        "local": "Acqua",
+        "phonetic": "AH-kwah"
+      },
+      "f02": {
+        "local": "Caffè",
+        "phonetic": "kah-FEH"
+      },
+      "f03": {
+        "local": "Birra",
+        "phonetic": "BEER-rah"
+      },
+      "f04": {
+        "local": "Menu",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "Il conto, per favore",
+        "phonetic": "eel KON-toh pair fah-VOH-reh"
+      },
+      "f06": {
+        "local": "Delizioso",
+        "phonetic": "deh-lee-tsee-OH-zoh"
+      },
+      "f07": {
+        "local": "Vegetariano",
+        "phonetic": "veh-jeh-tah-ree-AH-noh"
+      },
+      "f08": {
+        "local": "Sono allergico a...",
+        "phonetic": "SOH-noh ah-LAIR-jee-koh ah"
+      },
+      "e01": {
+        "local": "Aiuto!",
+        "phonetic": "ah-YOO-toh"
+      },
+      "e02": {
+        "local": "Ospedale",
+        "phonetic": "os-peh-DAH-leh"
+      },
+      "e03": {
+        "local": "Polizia",
+        "phonetic": "poh-lee-TSEE-ah"
+      },
+      "e04": {
+        "local": "Medico",
+        "phonetic": "MEH-dee-koh"
+      },
+      "e05": {
+        "local": "Farmacia",
+        "phonetic": "far-mah-CHEE-ah"
+      },
+      "e06": {
+        "local": "Ho bisogno di aiuto",
+        "phonetic": "oh bee-ZOH-nyoh dee ah-YOO-toh"
+      },
+      "e07": {
+        "local": "Mi sono perso",
+        "phonetic": "mee SOH-noh PAIR-soh"
+      },
+      "d01": {
+        "local": "Dov'è...?",
+        "phonetic": "doh-VEH"
+      },
+      "d02": {
+        "local": "Sinistra",
+        "phonetic": "see-NEES-trah"
+      },
+      "d03": {
+        "local": "Destra",
+        "phonetic": "DES-trah"
+      },
+      "d04": {
+        "local": "Dritto",
+        "phonetic": "DREET-toh"
+      },
+      "d05": {
+        "local": "Bagno",
+        "phonetic": "BAH-nyoh"
+      },
+      "d06": {
+        "local": "Stazione",
+        "phonetic": "stah-tsee-OH-neh"
+      },
+      "d07": {
+        "local": "Aeroporto",
+        "phonetic": "ah-eh-roh-POR-toh"
+      },
+      "d08": {
+        "local": "Hotel",
+        "phonetic": "oh-TEL"
+      },
+      "s01": {
+        "local": "Quanto costa?",
+        "phonetic": "KWAHN-toh KOS-tah"
+      },
+      "s02": {
+        "local": "Troppo caro",
+        "phonetic": "TROP-poh KAH-roh"
+      },
+      "s03": {
+        "local": "Contanti",
+        "phonetic": "kon-TAHN-tee"
+      },
+      "s04": {
+        "local": "Carta di credito",
+        "phonetic": "KAR-tah dee KREH-dee-toh"
+      },
+      "s05": {
+        "local": "Ricevuta",
+        "phonetic": "ree-cheh-VOO-tah"
+      },
+      "s06": {
+        "local": "Aperto",
+        "phonetic": "ah-PAIR-toh"
+      },
+      "s07": {
+        "local": "Chiuso",
+        "phonetic": "kee-OO-zoh"
+      }
+    },
+    "German": {
+      "b01": {
+        "local": "Hallo",
+        "phonetic": "HAH-loh"
+      },
+      "b02": {
+        "local": "Auf Wiedersehen",
+        "phonetic": "owf VEE-der-zay-en"
+      },
+      "b03": {
+        "local": "Danke",
+        "phonetic": "DAHN-kuh"
+      },
+      "b04": {
+        "local": "Ja",
+        "phonetic": "yah"
+      },
+      "b05": {
+        "local": "Nein",
+        "phonetic": "nine"
+      },
+      "b06": {
+        "local": "Bitte",
+        "phonetic": "BIT-tuh"
+      },
+      "b07": {
+        "local": "Entschuldigung",
+        "phonetic": "ent-SHOOL-dee-goong"
+      },
+      "b08": {
+        "local": "Es tut mir leid",
+        "phonetic": "es toot meer lite"
+      },
+      "b09": {
+        "local": "Ich verstehe nicht",
+        "phonetic": "ish fer-SHTAY-uh nisht"
+      },
+      "b10": {
+        "local": "Sprechen Sie Englisch?",
+        "phonetic": "SHPREH-khen zee ENG-lish"
+      },
+      "f01": {
+        "local": "Wasser",
+        "phonetic": "VAH-ser"
+      },
+      "f02": {
+        "local": "Kaffee",
+        "phonetic": "kah-FAY"
+      },
+      "f03": {
+        "local": "Bier",
+        "phonetic": "beer"
+      },
+      "f04": {
+        "local": "Speisekarte",
+        "phonetic": "SHPY-zuh-kar-tuh"
+      },
+      "f05": {
+        "local": "Die Rechnung, bitte",
+        "phonetic": "dee REKH-noong BIT-tuh"
+      },
+      "f06": {
+        "local": "Lecker",
+        "phonetic": "LEK-ker"
+      },
+      "f07": {
+        "local": "Vegetarisch",
+        "phonetic": "veh-geh-TAH-rish"
+      },
+      "f08": {
+        "local": "Ich bin allergisch gegen...",
+        "phonetic": "ish bin ah-LAIR-gish GAY-gen"
+      },
+      "e01": {
+        "local": "Hilfe!",
+        "phonetic": "HIL-fuh"
+      },
+      "e02": {
+        "local": "Krankenhaus",
+        "phonetic": "KRAHN-ken-house"
+      },
+      "e03": {
+        "local": "Polizei",
+        "phonetic": "poh-lee-TSAI"
+      },
+      "e04": {
+        "local": "Arzt",
+        "phonetic": "artst"
+      },
+      "e05": {
+        "local": "Apotheke",
+        "phonetic": "ah-poh-TAY-kuh"
+      },
+      "e06": {
+        "local": "Ich brauche Hilfe",
+        "phonetic": "ish BROW-khuh HIL-fuh"
+      },
+      "e07": {
+        "local": "Ich habe mich verlaufen",
+        "phonetic": "ish HAH-buh mish fer-LOW-fen"
+      },
+      "d01": {
+        "local": "Wo ist...?",
+        "phonetic": "voh ist"
+      },
+      "d02": {
+        "local": "Links",
+        "phonetic": "links"
+      },
+      "d03": {
+        "local": "Rechts",
+        "phonetic": "rekhts"
+      },
+      "d04": {
+        "local": "Geradeaus",
+        "phonetic": "geh-RAH-deh-ows"
+      },
+      "d05": {
+        "local": "Toilette",
+        "phonetic": "toy-LET-tuh"
+      },
+      "d06": {
+        "local": "Bahnhof",
+        "phonetic": "BAHN-hohf"
+      },
+      "d07": {
+        "local": "Flughafen",
+        "phonetic": "FLOOG-hah-fen"
+      },
+      "d08": {
+        "local": "Hotel",
+        "phonetic": "ho-TEL"
+      },
+      "s01": {
+        "local": "Wie viel kostet das?",
+        "phonetic": "vee feel KOS-tet dahs"
+      },
+      "s02": {
+        "local": "Zu teuer",
+        "phonetic": "tsoo TOY-er"
+      },
+      "s03": {
+        "local": "Bargeld",
+        "phonetic": "BAR-gelt"
+      },
+      "s04": {
+        "local": "Kreditkarte",
+        "phonetic": "kreh-DEET-kar-tuh"
+      },
+      "s05": {
+        "local": "Quittung",
+        "phonetic": "KVIT-toong"
+      },
+      "s06": {
+        "local": "Geöffnet",
+        "phonetic": "geh-ERF-net"
+      },
+      "s07": {
+        "local": "Geschlossen",
+        "phonetic": "geh-SHLOS-sen"
+      }
+    },
+    "Japanese": {
+      "b01": {
+        "local": "こんにちは",
+        "phonetic": "kon-NEE-chee-wah"
+      },
+      "b02": {
+        "local": "さようなら",
+        "phonetic": "sah-YOH-nah-rah"
+      },
+      "b03": {
+        "local": "ありがとう",
+        "phonetic": "ah-ree-GAH-toh"
+      },
+      "b04": {
+        "local": "はい",
+        "phonetic": "hai"
+      },
+      "b05": {
+        "local": "いいえ",
+        "phonetic": "ee-EH"
+      },
+      "b06": {
+        "local": "お願いします",
+        "phonetic": "oh-neh-GAI-shee-mahs"
+      },
+      "b07": {
+        "local": "すみません",
+        "phonetic": "soo-mee-mah-SEN"
+      },
+      "b08": {
+        "local": "ごめんなさい",
+        "phonetic": "goh-men-nah-SAI"
+      },
+      "b09": {
+        "local": "わかりません",
+        "phonetic": "wah-kah-ree-mah-SEN"
+      },
+      "b10": {
+        "local": "英語を話せますか?",
+        "phonetic": "AY-go oh hah-nah-seh-MAHS-kah"
+      },
+      "f01": {
+        "local": "水",
+        "phonetic": "mee-ZOO"
+      },
+      "f02": {
+        "local": "コーヒー",
+        "phonetic": "KOH-hee"
+      },
+      "f03": {
+        "local": "ビール",
+        "phonetic": "BEE-roo"
+      },
+      "f04": {
+        "local": "メニュー",
+        "phonetic": "MEH-nyoo"
+      },
+      "f05": {
+        "local": "お会計お願いします",
+        "phonetic": "oh-kai-KAY oh-neh-GAI-shee-mahs"
+      },
+      "f06": {
+        "local": "おいしい",
+        "phonetic": "oy-SHEE"
+      },
+      "f07": {
+        "local": "ベジタリアン",
+        "phonetic": "beh-jee-TAH-ree-ahn"
+      },
+      "f08": {
+        "local": "アレルギーがあります",
+        "phonetic": "ah-reh-roo-GEE gah ah-ree-MAHS"
+      },
+      "e01": {
+        "local": "助けて!",
+        "phonetic": "tah-soo-KEH-teh"
+      },
+      "e02": {
+        "local": "病院",
+        "phonetic": "byoh-EEN"
+      },
+      "e03": {
+        "local": "警察",
+        "phonetic": "kay-SAH-tsoo"
+      },
+      "e04": {
+        "local": "医者",
+        "phonetic": "ee-SHAH"
+      },
+      "e05": {
+        "local": "薬局",
+        "phonetic": "yahk-KYOH-koo"
+      },
+      "e06": {
+        "local": "助けが必要です",
+        "phonetic": "tah-soo-KEH gah hee-tsoo-YOH dehs"
+      },
+      "e07": {
+        "local": "道に迷いました",
+        "phonetic": "mee-CHEE nee mah-yoy-mah-SHEE-tah"
+      },
+      "d01": {
+        "local": "...はどこですか?",
+        "phonetic": "...wah DOH-koh dehs-KAH"
+      },
+      "d02": {
+        "local": "左",
+        "phonetic": "hee-DAH-ree"
+      },
+      "d03": {
+        "local": "右",
+        "phonetic": "mee-GEE"
+      },
+      "d04": {
+        "local": "まっすぐ",
+        "phonetic": "mahs-SOO-goo"
+      },
+      "d05": {
+        "local": "トイレ",
+        "phonetic": "TOY-reh"
+      },
+      "d06": {
+        "local": "駅",
+        "phonetic": "EH-kee"
+      },
+      "d07": {
+        "local": "空港",
+        "phonetic": "koo-KOH"
+      },
+      "d08": {
+        "local": "ホテル",
+        "phonetic": "hoh-TEH-roo"
+      },
+      "s01": {
+        "local": "いくらですか?",
+        "phonetic": "ee-KOO-rah dehs-KAH"
+      },
+      "s02": {
+        "local": "高すぎます",
+        "phonetic": "tah-kah-SOO-gee-mahs"
+      },
+      "s03": {
+        "local": "現金",
+        "phonetic": "GEN-keen"
+      },
+      "s04": {
+        "local": "クレジットカード",
+        "phonetic": "koo-reh-jeet-toh KAH-doh"
+      },
+      "s05": {
+        "local": "レシート",
+        "phonetic": "reh-SHEE-toh"
+      },
+      "s06": {
+        "local": "営業中",
+        "phonetic": "ay-gyoh-CHOO"
+      },
+      "s07": {
+        "local": "閉店",
+        "phonetic": "hay-TEN"
+      }
+    },
+    "Thai": {
+      "b01": {
+        "local": "สวัสดี",
+        "phonetic": "sah-waht-DEE"
+      },
+      "b02": {
+        "local": "ลาก่อน",
+        "phonetic": "lah-GORN"
+      },
+      "b03": {
+        "local": "ขอบคุณ",
+        "phonetic": "kop-KOON"
+      },
+      "b04": {
+        "local": "ใช่",
+        "phonetic": "chai"
+      },
+      "b05": {
+        "local": "ไม่",
+        "phonetic": "mai"
+      },
+      "b06": {
+        "local": "กรุณา",
+        "phonetic": "gah-roo-NAH"
+      },
+      "b07": {
+        "local": "ขอโทษ",
+        "phonetic": "kor-TOHT"
+      },
+      "b08": {
+        "local": "ขอโทษ",
+        "phonetic": "kor-TOHT"
+      },
+      "b09": {
+        "local": "ไม่เข้าใจ",
+        "phonetic": "mai KOW-jai"
+      },
+      "b10": {
+        "local": "คุณพูดภาษาอังกฤษได้ไหม?",
+        "phonetic": "koon poot PAH-sah ang-GRIT dai MAI"
+      },
+      "f01": {
+        "local": "น้ำ",
+        "phonetic": "nahm"
+      },
+      "f02": {
+        "local": "กาแฟ",
+        "phonetic": "gah-FAE"
+      },
+      "f03": {
+        "local": "เบียร์",
+        "phonetic": "bee-AH"
+      },
+      "f04": {
+        "local": "เมนู",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "เก็บเงิน",
+        "phonetic": "gep NGERN"
+      },
+      "f06": {
+        "local": "อร่อย",
+        "phonetic": "ah-ROY"
+      },
+      "f07": {
+        "local": "มังสวิรัติ",
+        "phonetic": "mahng-sah-wee-RAHT"
+      },
+      "f08": {
+        "local": "ฉันแพ้...",
+        "phonetic": "chan PAE..."
+      },
+      "e01": {
+        "local": "ช่วยด้วย!",
+        "phonetic": "CHUAY duay"
+      },
+      "e02": {
+        "local": "โรงพยาบาล",
+        "phonetic": "rohng pah-yah-BAHN"
+      },
+      "e03": {
+        "local": "ตำรวจ",
+        "phonetic": "tahm-RUAT"
+      },
+      "e04": {
+        "local": "หมอ",
+        "phonetic": "mor"
+      },
+      "e05": {
+        "local": "ร้านขายยา",
+        "phonetic": "rahn kai YAH"
+      },
+      "e06": {
+        "local": "ฉันต้องการความช่วยเหลือ",
+        "phonetic": "chan TONG-gahn kwahm CHUAY-leuah"
+      },
+      "e07": {
+        "local": "ฉันหลงทาง",
+        "phonetic": "chan LONG tahng"
+      },
+      "d01": {
+        "local": "...อยู่ที่ไหน?",
+        "phonetic": "...yoo tee NAI"
+      },
+      "d02": {
+        "local": "ซ้าย",
+        "phonetic": "sai"
+      },
+      "d03": {
+        "local": "ขวา",
+        "phonetic": "kwah"
+      },
+      "d04": {
+        "local": "ตรงไป",
+        "phonetic": "trong PAI"
+      },
+      "d05": {
+        "local": "ห้องน้ำ",
+        "phonetic": "hong NAHM"
+      },
+      "d06": {
+        "local": "สถานีรถไฟ",
+        "phonetic": "sah-TAH-nee rot FAI"
+      },
+      "d07": {
+        "local": "สนามบิน",
+        "phonetic": "sah-NAHM bin"
+      },
+      "d08": {
+        "local": "โรงแรม",
+        "phonetic": "rohng RAEM"
+      },
+      "s01": {
+        "local": "เท่าไหร่?",
+        "phonetic": "tao-RAI"
+      },
+      "s02": {
+        "local": "แพงเกินไป",
+        "phonetic": "paeng GERN pai"
+      },
+      "s03": {
+        "local": "เงินสด",
+        "phonetic": "ngern SOT"
+      },
+      "s04": {
+        "local": "บัตรเครดิต",
+        "phonetic": "baht KREH-dit"
+      },
+      "s05": {
+        "local": "ใบเสร็จ",
+        "phonetic": "bai SET"
+      },
+      "s06": {
+        "local": "เปิด",
+        "phonetic": "bpert"
+      },
+      "s07": {
+        "local": "ปิด",
+        "phonetic": "bpit"
+      }
+    },
+    "Portuguese": {
+      "b01": {
+        "local": "Olá",
+        "phonetic": "oh-LAH"
+      },
+      "b02": {
+        "local": "Adeus",
+        "phonetic": "ah-DAY-oosh"
+      },
+      "b03": {
+        "local": "Obrigado",
+        "phonetic": "oh-bree-GAH-doo"
+      },
+      "b04": {
+        "local": "Sim",
+        "phonetic": "seem"
+      },
+      "b05": {
+        "local": "Não",
+        "phonetic": "now"
+      },
+      "b06": {
+        "local": "Por favor",
+        "phonetic": "por fah-VOR"
+      },
+      "b07": {
+        "local": "Com licença",
+        "phonetic": "kohm lee-SEN-sah"
+      },
+      "b08": {
+        "local": "Desculpe",
+        "phonetic": "desh-KOOL-peh"
+      },
+      "b09": {
+        "local": "Não entendo",
+        "phonetic": "now en-TEN-doo"
+      },
+      "b10": {
+        "local": "Fala inglês?",
+        "phonetic": "FAH-lah een-GLAYSH"
+      },
+      "f01": {
+        "local": "Água",
+        "phonetic": "AH-gwah"
+      },
+      "f02": {
+        "local": "Café",
+        "phonetic": "kah-FEH"
+      },
+      "f03": {
+        "local": "Cerveja",
+        "phonetic": "ser-VAY-zhah"
+      },
+      "f04": {
+        "local": "Menu",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "A conta, por favor",
+        "phonetic": "ah KON-tah por fah-VOR"
+      },
+      "f06": {
+        "local": "Delicioso",
+        "phonetic": "deh-lee-see-OH-zoo"
+      },
+      "f07": {
+        "local": "Vegetariano",
+        "phonetic": "veh-zheh-tah-ree-AH-noo"
+      },
+      "f08": {
+        "local": "Sou alérgico a...",
+        "phonetic": "soh ah-LAIR-zhee-koo ah"
+      },
+      "e01": {
+        "local": "Socorro!",
+        "phonetic": "soh-KOH-hoo"
+      },
+      "e02": {
+        "local": "Hospital",
+        "phonetic": "osh-pee-TAHL"
+      },
+      "e03": {
+        "local": "Polícia",
+        "phonetic": "poh-LEE-see-ah"
+      },
+      "e04": {
+        "local": "Médico",
+        "phonetic": "MEH-dee-koo"
+      },
+      "e05": {
+        "local": "Farmácia",
+        "phonetic": "far-MAH-see-ah"
+      },
+      "e06": {
+        "local": "Preciso de ajuda",
+        "phonetic": "preh-SEE-zoo deh ah-ZHOO-dah"
+      },
+      "e07": {
+        "local": "Estou perdido",
+        "phonetic": "esh-TOH per-DEE-doo"
+      },
+      "d01": {
+        "local": "Onde fica...?",
+        "phonetic": "ON-deh FEE-kah"
+      },
+      "d02": {
+        "local": "Esquerda",
+        "phonetic": "esh-KAIR-dah"
+      },
+      "d03": {
+        "local": "Direita",
+        "phonetic": "dee-RAY-tah"
+      },
+      "d04": {
+        "local": "Em frente",
+        "phonetic": "em FREN-teh"
+      },
+      "d05": {
+        "local": "Banheiro",
+        "phonetic": "bahn-YAY-roo"
+      },
+      "d06": {
+        "local": "Estação de trem",
+        "phonetic": "esh-tah-SOW deh tren"
+      },
+      "d07": {
+        "local": "Aeroporto",
+        "phonetic": "ah-eh-roh-POR-too"
+      },
+      "d08": {
+        "local": "Hotel",
+        "phonetic": "oh-TEL"
+      },
+      "s01": {
+        "local": "Quanto custa?",
+        "phonetic": "KWAHN-too KOOS-tah"
+      },
+      "s02": {
+        "local": "Muito caro",
+        "phonetic": "MWEEN-too KAH-roo"
+      },
+      "s03": {
+        "local": "Dinheiro",
+        "phonetic": "deen-YAY-roo"
+      },
+      "s04": {
+        "local": "Cartão de crédito",
+        "phonetic": "kar-TOW deh KREH-dee-too"
+      },
+      "s05": {
+        "local": "Recibo",
+        "phonetic": "heh-SEE-boo"
+      },
+      "s06": {
+        "local": "Aberto",
+        "phonetic": "ah-BAIR-too"
+      },
+      "s07": {
+        "local": "Fechado",
+        "phonetic": "feh-SHAH-doo"
+      }
+    },
+    "Turkish": {
+      "b01": {
+        "local": "Merhaba",
+        "phonetic": "MARE-hah-bah"
+      },
+      "b02": {
+        "local": "Hoşça kal",
+        "phonetic": "hosh-CHA kahl"
+      },
+      "b03": {
+        "local": "Teşekkür ederim",
+        "phonetic": "teh-shek-KOOR eh-deh-REEM"
+      },
+      "b04": {
+        "local": "Evet",
+        "phonetic": "eh-VET"
+      },
+      "b05": {
+        "local": "Hayır",
+        "phonetic": "hah-YUHR"
+      },
+      "b06": {
+        "local": "Lütfen",
+        "phonetic": "LEWT-fen"
+      },
+      "b07": {
+        "local": "Afedersiniz",
+        "phonetic": "ah-feh-DAIR-see-neez"
+      },
+      "b08": {
+        "local": "Özür dilerim",
+        "phonetic": "er-ZEWR dee-leh-REEM"
+      },
+      "b09": {
+        "local": "Anlamıyorum",
+        "phonetic": "ahn-lah-MUH-yoh-room"
+      },
+      "b10": {
+        "local": "İngilizce biliyor musunuz?",
+        "phonetic": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-NOOZ"
+      },
+      "f01": {
+        "local": "Su",
+        "phonetic": "soo"
+      },
+      "f02": {
+        "local": "Kahve",
+        "phonetic": "kahv-VEH"
+      },
+      "f03": {
+        "local": "Bira",
+        "phonetic": "bee-RAH"
+      },
+      "f04": {
+        "local": "Menü",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "Hesap, lütfen",
+        "phonetic": "heh-SAHP LEWT-fen"
+      },
+      "f06": {
+        "local": "Lezzetli",
+        "phonetic": "lez-ZET-lee"
+      },
+      "f07": {
+        "local": "Vejetaryen",
+        "phonetic": "veh-zheh-tahr-YEN"
+      },
+      "f08": {
+        "local": "...alerjim var",
+        "phonetic": "...ah-LAIR-zheem vahr"
+      },
+      "e01": {
+        "local": "İmdat!",
+        "phonetic": "eem-DAHT"
+      },
+      "e02": {
+        "local": "Hastane",
+        "phonetic": "hahs-tah-NEH"
+      },
+      "e03": {
+        "local": "Polis",
+        "phonetic": "poh-LEES"
+      },
+      "e04": {
+        "local": "Doktor",
+        "phonetic": "dok-TOR"
+      },
+      "e05": {
+        "local": "Eczane",
+        "phonetic": "ej-zah-NEH"
+      },
+      "e06": {
+        "local": "Yardıma ihtiyacım var",
+        "phonetic": "yahr-DUH-mah eeh-tee-yah-JUHM vahr"
+      },
+      "e07": {
+        "local": "Kayboldum",
+        "phonetic": "kai-bol-DOOM"
+      },
+      "d01": {
+        "local": "...nerede?",
+        "phonetic": "...neh-reh-DEH"
+      },
+      "d02": {
+        "local": "Sol",
+        "phonetic": "sol"
+      },
+      "d03": {
+        "local": "Sağ",
+        "phonetic": "sah"
+      },
+      "d04": {
+        "local": "Düz",
+        "phonetic": "dooz"
+      },
+      "d05": {
+        "local": "Tuvalet",
+        "phonetic": "too-vah-LET"
+      },
+      "d06": {
+        "local": "Tren istasyonu",
+        "phonetic": "tren ees-tahs-YOH-noo"
+      },
+      "d07": {
+        "local": "Havalimanı",
+        "phonetic": "hah-vah-lee-MAH-nuh"
+      },
+      "d08": {
+        "local": "Otel",
+        "phonetic": "oh-TEL"
+      },
+      "s01": {
+        "local": "Ne kadar?",
+        "phonetic": "neh kah-DAHR"
+      },
+      "s02": {
+        "local": "Çok pahalı",
+        "phonetic": "chok pah-hah-LUH"
+      },
+      "s03": {
+        "local": "Nakit",
+        "phonetic": "nah-KEET"
+      },
+      "s04": {
+        "local": "Kredi kartı",
+        "phonetic": "kreh-DEE kahr-TUH"
+      },
+      "s05": {
+        "local": "Fiş",
+        "phonetic": "feesh"
+      },
+      "s06": {
+        "local": "Açık",
+        "phonetic": "ah-CHUHK"
+      },
+      "s07": {
+        "local": "Kapalı",
+        "phonetic": "kah-pah-LUH"
+      }
+    },
+    "Greek": {
+      "b01": {
+        "local": "Γεια σας",
+        "phonetic": "YAH-sahs"
+      },
+      "b02": {
+        "local": "Αντίο",
+        "phonetic": "ahn-DEE-oh"
+      },
+      "b03": {
+        "local": "Ευχαριστώ",
+        "phonetic": "ef-hah-rees-TOH"
+      },
+      "b04": {
+        "local": "Ναι",
+        "phonetic": "neh"
+      },
+      "b05": {
+        "local": "Όχι",
+        "phonetic": "OH-hee"
+      },
+      "b06": {
+        "local": "Παρακαλώ",
+        "phonetic": "pah-rah-kah-LOH"
+      },
+      "b07": {
+        "local": "Συγγνώμη",
+        "phonetic": "seeg-NOH-mee"
+      },
+      "b08": {
+        "local": "Λυπάμαι",
+        "phonetic": "lee-PAH-meh"
+      },
+      "b09": {
+        "local": "Δεν καταλαβαίνω",
+        "phonetic": "then kah-tah-lah-VEH-noh"
+      },
+      "b10": {
+        "local": "Μιλάτε αγγλικά?",
+        "phonetic": "mee-LAH-teh ahng-lee-KAH"
+      },
+      "f01": {
+        "local": "Νερό",
+        "phonetic": "neh-ROH"
+      },
+      "f02": {
+        "local": "Καφές",
+        "phonetic": "kah-FES"
+      },
+      "f03": {
+        "local": "Μπίρα",
+        "phonetic": "BEE-rah"
+      },
+      "f04": {
+        "local": "Μενού",
+        "phonetic": "meh-NOO"
+      },
+      "f05": {
+        "local": "Τον λογαριασμό, παρακαλώ",
+        "phonetic": "ton loh-gah-ree-ahz-MOH pah-rah-kah-LOH"
+      },
+      "f06": {
+        "local": "Νόστιμο",
+        "phonetic": "NOH-stee-moh"
+      },
+      "f07": {
+        "local": "Χορτοφάγος",
+        "phonetic": "hor-toh-FAH-gohs"
+      },
+      "f08": {
+        "local": "Είμαι αλλεργικός σε...",
+        "phonetic": "EE-meh ah-ler-ghee-KOHS seh"
+      },
+      "e01": {
+        "local": "Βοήθεια!",
+        "phonetic": "voh-EE-thee-ah"
+      },
+      "e02": {
+        "local": "Νοσοκομείο",
+        "phonetic": "noh-soh-koh-MEE-oh"
+      },
+      "e03": {
+        "local": "Αστυνομία",
+        "phonetic": "ah-stee-noh-MEE-ah"
+      },
+      "e04": {
+        "local": "Γιατρός",
+        "phonetic": "yah-TROHS"
+      },
+      "e05": {
+        "local": "Φαρμακείο",
+        "phonetic": "far-mah-KEE-oh"
+      },
+      "e06": {
+        "local": "Χρειάζομαι βοήθεια",
+        "phonetic": "khree-AH-zoh-meh voh-EE-thee-ah"
+      },
+      "e07": {
+        "local": "Έχω χαθεί",
+        "phonetic": "EH-khoh khah-THEE"
+      },
+      "d01": {
+        "local": "Πού είναι...?",
+        "phonetic": "poo EE-neh"
+      },
+      "d02": {
+        "local": "Αριστερά",
+        "phonetic": "ah-ree-steh-RAH"
+      },
+      "d03": {
+        "local": "Δεξιά",
+        "phonetic": "thek-see-AH"
+      },
+      "d04": {
+        "local": "Ευθεία",
+        "phonetic": "ef-THEE-ah"
+      },
+      "d05": {
+        "local": "Τουαλέτα",
+        "phonetic": "too-ah-LEH-tah"
+      },
+      "d06": {
+        "local": "Σταθμός τρένου",
+        "phonetic": "stahth-MOHS TREH-noo"
+      },
+      "d07": {
+        "local": "Αεροδρόμιο",
+        "phonetic": "ah-eh-roh-THROH-mee-oh"
+      },
+      "d08": {
+        "local": "Ξενοδοχείο",
+        "phonetic": "kseh-noh-thoh-KHEE-oh"
+      },
+      "s01": {
+        "local": "Πόσο κάνει?",
+        "phonetic": "POH-soh KAH-nee"
+      },
+      "s02": {
+        "local": "Πολύ ακριβό",
+        "phonetic": "poh-LEE ah-kree-VOH"
+      },
+      "s03": {
+        "local": "Μετρητά",
+        "phonetic": "meh-tree-TAH"
+      },
+      "s04": {
+        "local": "Πιστωτική κάρτα",
+        "phonetic": "pee-stoh-tee-KEE KAR-tah"
+      },
+      "s05": {
+        "local": "Απόδειξη",
+        "phonetic": "ah-POH-theek-see"
+      },
+      "s06": {
+        "local": "Ανοιχτό",
+        "phonetic": "ah-neekh-TOH"
+      },
+      "s07": {
+        "local": "Κλειστό",
+        "phonetic": "klee-STOH"
+      }
+    },
+    "Arabic": {
+      "b01": {
+        "local": "مرحبا",
+        "phonetic": "MAR-hah-bah"
+      },
+      "b02": {
+        "local": "مع السلامة",
+        "phonetic": "mah ah-sah-LAH-mah"
+      },
+      "b03": {
+        "local": "شكرا",
+        "phonetic": "SHOOK-ran"
+      },
+      "b04": {
+        "local": "نعم",
+        "phonetic": "nah-AM"
+      },
+      "b05": {
+        "local": "لا",
+        "phonetic": "lah"
+      },
+      "b06": {
+        "local": "من فضلك",
+        "phonetic": "min FAHD-lak"
+      },
+      "b07": {
+        "local": "عفوا",
+        "phonetic": "AHF-wan"
+      },
+      "b08": {
+        "local": "آسف",
+        "phonetic": "AH-sef"
+      },
+      "b09": {
+        "local": "لا أفهم",
+        "phonetic": "lah AF-ham"
+      },
+      "b10": {
+        "local": "هل تتكلم الإنجليزية?",
+        "phonetic": "hal tah-tah-KAL-lam al-in-glee-ZEE-yah"
+      },
+      "f01": {
+        "local": "ماء",
+        "phonetic": "MAH"
+      },
+      "f02": {
+        "local": "قهوة",
+        "phonetic": "KAH-wah"
+      },
+      "f03": {
+        "local": "بيرة",
+        "phonetic": "BEE-rah"
+      },
+      "f04": {
+        "local": "قائمة الطعام",
+        "phonetic": "KAH-ee-mah at-TAH-am"
+      },
+      "f05": {
+        "local": "الحساب من فضلك",
+        "phonetic": "al-hee-SAHB min FAHD-lak"
+      },
+      "f06": {
+        "local": "لذيذ",
+        "phonetic": "lah-ZEEZ"
+      },
+      "f07": {
+        "local": "نباتي",
+        "phonetic": "nah-bah-TEE"
+      },
+      "f08": {
+        "local": "عندي حساسية من...",
+        "phonetic": "AHN-dee hah-sah-SEE-yah min"
+      },
+      "e01": {
+        "local": "النجدة!",
+        "phonetic": "an-NAJ-dah"
+      },
+      "e02": {
+        "local": "مستشفى",
+        "phonetic": "moos-TASH-fah"
+      },
+      "e03": {
+        "local": "شرطة",
+        "phonetic": "SHOOR-tah"
+      },
+      "e04": {
+        "local": "طبيب",
+        "phonetic": "tah-BEEB"
+      },
+      "e05": {
+        "local": "صيدلية",
+        "phonetic": "sai-dah-LEE-yah"
+      },
+      "e06": {
+        "local": "أحتاج مساعدة",
+        "phonetic": "ah-TAHJ moo-SAH-ah-dah"
+      },
+      "e07": {
+        "local": "أنا تائه",
+        "phonetic": "AH-nah TAH-eh"
+      },
+      "d01": {
+        "local": "أين...?",
+        "phonetic": "AY-nah"
+      },
+      "d02": {
+        "local": "يسار",
+        "phonetic": "yah-SAHR"
+      },
+      "d03": {
+        "local": "يمين",
+        "phonetic": "yah-MEEN"
+      },
+      "d04": {
+        "local": "مباشرة",
+        "phonetic": "moo-BAH-shah-rah"
+      },
+      "d05": {
+        "local": "حمام",
+        "phonetic": "ham-MAHM"
+      },
+      "d06": {
+        "local": "محطة القطار",
+        "phonetic": "mah-HAT-tah al-kee-TAHR"
+      },
+      "d07": {
+        "local": "مطار",
+        "phonetic": "mah-TAHR"
+      },
+      "d08": {
+        "local": "فندق",
+        "phonetic": "foon-DOOK"
+      },
+      "s01": {
+        "local": "بكم هذا?",
+        "phonetic": "bee-KAM HAH-thah"
+      },
+      "s02": {
+        "local": "غالي جدا",
+        "phonetic": "GAH-lee JID-dan"
+      },
+      "s03": {
+        "local": "نقدا",
+        "phonetic": "NAHK-dan"
+      },
+      "s04": {
+        "local": "بطاقة ائتمان",
+        "phonetic": "bee-TAH-kah eet-tee-MAHN"
+      },
+      "s05": {
+        "local": "إيصال",
+        "phonetic": "ee-SAHL"
+      },
+      "s06": {
+        "local": "مفتوح",
+        "phonetic": "maf-TOOH"
+      },
+      "s07": {
+        "local": "مغلق",
+        "phonetic": "moog-LAHK"
+      }
+    },
+    "Hindi": {
+      "b01": {
+        "local": "नमस्ते",
+        "phonetic": "nah-mah-STAY"
+      },
+      "b02": {
+        "local": "अलविदा",
+        "phonetic": "ahl-vee-DAH"
+      },
+      "b03": {
+        "local": "धन्यवाद",
+        "phonetic": "dhun-yah-VAHD"
+      },
+      "b04": {
+        "local": "हाँ",
+        "phonetic": "hahn"
+      },
+      "b05": {
+        "local": "नहीं",
+        "phonetic": "nah-HEEN"
+      },
+      "b06": {
+        "local": "कृपया",
+        "phonetic": "krip-YAH"
+      },
+      "b07": {
+        "local": "माफ़ कीजिए",
+        "phonetic": "mahf KEE-jee-yeh"
+      },
+      "b08": {
+        "local": "माफ़ी",
+        "phonetic": "MAH-fee"
+      },
+      "b09": {
+        "local": "मुझे समझ नहीं आया",
+        "phonetic": "MOO-jhey samajh nah-HEEN AH-yah"
+      },
+      "b10": {
+        "local": "क्या आप अंग्रेज़ी बोलते हैं?",
+        "phonetic": "kyah ahp ang-REH-zee BOL-tey hain"
+      },
+      "f01": {
+        "local": "पानी",
+        "phonetic": "PAH-nee"
+      },
+      "f02": {
+        "local": "कॉफ़ी",
+        "phonetic": "KOF-fee"
+      },
+      "f03": {
+        "local": "बीयर",
+        "phonetic": "BEER"
+      },
+      "f04": {
+        "local": "मेन्यू",
+        "phonetic": "MEN-yoo"
+      },
+      "f05": {
+        "local": "बिल दीजिए",
+        "phonetic": "bill DEE-jee-yeh"
+      },
+      "f06": {
+        "local": "स्वादिष्ट",
+        "phonetic": "svah-DEESHT"
+      },
+      "f07": {
+        "local": "शाकाहारी",
+        "phonetic": "shah-kah-HAH-ree"
+      },
+      "f08": {
+        "local": "मुझे एलर्जी है...",
+        "phonetic": "MOO-jhey uh-LAR-jee hai"
+      },
+      "e01": {
+        "local": "मदद!",
+        "phonetic": "MAH-dahd"
+      },
+      "e02": {
+        "local": "अस्पताल",
+        "phonetic": "ahs-pah-TAHL"
+      },
+      "e03": {
+        "local": "पुलिस",
+        "phonetic": "poo-LEES"
+      },
+      "e04": {
+        "local": "डॉक्टर",
+        "phonetic": "DOK-tar"
+      },
+      "e05": {
+        "local": "दवाखाना",
+        "phonetic": "dah-vah-KHAH-nah"
+      },
+      "e06": {
+        "local": "मुझे मदद चाहिए",
+        "phonetic": "MOO-jhey MAH-dahd CHAH-hee-yeh"
+      },
+      "e07": {
+        "local": "मैं खो गया हूँ",
+        "phonetic": "main KHO gah-YAH hoon"
+      },
+      "d01": {
+        "local": "...कहाँ है?",
+        "phonetic": "...kah-HAHN hai"
+      },
+      "d02": {
+        "local": "बाएँ",
+        "phonetic": "BAH-yen"
+      },
+      "d03": {
+        "local": "दाएँ",
+        "phonetic": "DAH-yen"
+      },
+      "d04": {
+        "local": "सीधे",
+        "phonetic": "SEE-dhey"
+      },
+      "d05": {
+        "local": "शौचालय",
+        "phonetic": "show-CHAH-lay"
+      },
+      "d06": {
+        "local": "रेलवे स्टेशन",
+        "phonetic": "RAIL-way STAY-shun"
+      },
+      "d07": {
+        "local": "हवाई अड्डा",
+        "phonetic": "hah-VAH-ee uhd-DAH"
+      },
+      "d08": {
+        "local": "होटल",
+        "phonetic": "HO-tel"
+      },
+      "s01": {
+        "local": "कितना?",
+        "phonetic": "KIT-nah"
+      },
+      "s02": {
+        "local": "बहुत महंगा",
+        "phonetic": "bah-HOOT mah-HUN-gah"
+      },
+      "s03": {
+        "local": "नकद",
+        "phonetic": "NAH-kahd"
+      },
+      "s04": {
+        "local": "क्रेडिट कार्ड",
+        "phonetic": "KREH-dit KAHRD"
+      },
+      "s05": {
+        "local": "रसीद",
+        "phonetic": "rah-SEED"
+      },
+      "s06": {
+        "local": "खुला",
+        "phonetic": "KHOO-lah"
+      },
+      "s07": {
+        "local": "बंद",
+        "phonetic": "buhnd"
+      }
+    },
+    "Russian": {
+      "b01": {
+        "local": "Привет",
+        "phonetic": "pree-VYET"
+      },
+      "b02": {
+        "local": "До свидания",
+        "phonetic": "dah svee-DAH-nyah"
+      },
+      "b03": {
+        "local": "Спасибо",
+        "phonetic": "spah-SEE-bah"
+      },
+      "b04": {
+        "local": "Да",
+        "phonetic": "dah"
+      },
+      "b05": {
+        "local": "Нет",
+        "phonetic": "nyet"
+      },
+      "b06": {
+        "local": "Пожалуйста",
+        "phonetic": "pah-ZHAHL-stah"
+      },
+      "b07": {
+        "local": "Извините",
+        "phonetic": "eez-vee-NEE-tyeh"
+      },
+      "b08": {
+        "local": "Простите",
+        "phonetic": "prah-STEE-tyeh"
+      },
+      "b09": {
+        "local": "Я не понимаю",
+        "phonetic": "yah nyeh pah-nee-MAH-yoo"
+      },
+      "b10": {
+        "local": "Вы говорите по-английски?",
+        "phonetic": "vee gah-vah-REE-tyeh pah ahn-GLEE-skee"
+      },
+      "f01": {
+        "local": "Вода",
+        "phonetic": "vah-DAH"
+      },
+      "f02": {
+        "local": "Кофе",
+        "phonetic": "KOH-fyeh"
+      },
+      "f03": {
+        "local": "Пиво",
+        "phonetic": "PEE-vah"
+      },
+      "f04": {
+        "local": "Меню",
+        "phonetic": "meh-NYOO"
+      },
+      "f05": {
+        "local": "Счёт, пожалуйста",
+        "phonetic": "shyot pah-ZHAHL-stah"
+      },
+      "f06": {
+        "local": "Вкусно",
+        "phonetic": "VKOOS-nah"
+      },
+      "f07": {
+        "local": "Вегетарианец",
+        "phonetic": "veh-geh-tah-ree-AH-nyets"
+      },
+      "f08": {
+        "local": "У меня аллергия на...",
+        "phonetic": "oo meh-NYAH ah-lehr-GEE-yah nah"
+      },
+      "e01": {
+        "local": "Помогите!",
+        "phonetic": "pah-mah-GEE-tyeh"
+      },
+      "e02": {
+        "local": "Больница",
+        "phonetic": "bahl-NEE-tsah"
+      },
+      "e03": {
+        "local": "Полиция",
+        "phonetic": "pah-LEE-tsee-yah"
+      },
+      "e04": {
+        "local": "Врач",
+        "phonetic": "vrahch"
+      },
+      "e05": {
+        "local": "Аптека",
+        "phonetic": "ahp-TYEH-kah"
+      },
+      "e06": {
+        "local": "Мне нужна помощь",
+        "phonetic": "mnyeh noozh-NAH POH-mahsh"
+      },
+      "e07": {
+        "local": "Я заблудился",
+        "phonetic": "yah zah-bloo-DEEL-syah"
+      },
+      "d01": {
+        "local": "Где...?",
+        "phonetic": "gdyeh"
+      },
+      "d02": {
+        "local": "Налево",
+        "phonetic": "nah-LYEH-vah"
+      },
+      "d03": {
+        "local": "Направо",
+        "phonetic": "nah-PRAH-vah"
+      },
+      "d04": {
+        "local": "Прямо",
+        "phonetic": "PRYAH-mah"
+      },
+      "d05": {
+        "local": "Туалет",
+        "phonetic": "too-ah-LYET"
+      },
+      "d06": {
+        "local": "Вокзал",
+        "phonetic": "vahk-ZAHL"
+      },
+      "d07": {
+        "local": "Аэропорт",
+        "phonetic": "ah-eh-rah-PORT"
+      },
+      "d08": {
+        "local": "Гостиница",
+        "phonetic": "gahs-TEE-nee-tsah"
+      },
+      "s01": {
+        "local": "Сколько?",
+        "phonetic": "SKOHL-kah"
+      },
+      "s02": {
+        "local": "Слишком дорого",
+        "phonetic": "SLEESH-kahm DOH-rah-gah"
+      },
+      "s03": {
+        "local": "Наличные",
+        "phonetic": "nah-LEECH-nee-yeh"
+      },
+      "s04": {
+        "local": "Кредитная карта",
+        "phonetic": "kreh-DEET-nah-yah KAHR-tah"
+      },
+      "s05": {
+        "local": "Чек",
+        "phonetic": "chyek"
+      },
+      "s06": {
+        "local": "Открыто",
+        "phonetic": "aht-KREE-tah"
+      },
+      "s07": {
+        "local": "Закрыто",
+        "phonetic": "zah-KREE-tah"
+      }
+    }
+  }
+}

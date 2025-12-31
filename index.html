@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="LingoCue - Instant travel translation flashcards. Works offline.">
+    <meta name="theme-color" content="#09090b">
+    <title>LingoCue - Travel Translations</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        border: 'hsl(var(--border))',
+                        input: 'hsl(var(--input))',
+                        ring: 'hsl(var(--ring))',
+                        background: 'hsl(var(--background))',
+                        foreground: 'hsl(var(--foreground))',
+                        primary: {
+                            DEFAULT: 'hsl(var(--primary))',
+                            foreground: 'hsl(var(--primary-foreground))',
+                        },
+                        muted: {
+                            DEFAULT: 'hsl(var(--muted))',
+                            foreground: 'hsl(var(--muted-foreground))',
+                        },
+                        accent: {
+                            DEFAULT: 'hsl(var(--accent))',
+                            foreground: 'hsl(var(--accent-foreground))',
+                        },
+                        card: {
+                            DEFAULT: 'hsl(var(--card))',
+                            foreground: 'hsl(var(--card-foreground))',
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-background text-foreground min-h-screen font-sans antialiased">
+    <div id="app" class="max-w-md mx-auto px-4 py-4">
+
+        <!-- Header -->
+        <header class="flex items-center justify-between mb-6">
+            <h1 class="text-xl font-semibold tracking-tight">LingoCue</h1>
+            <div class="flex items-center gap-3">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="p-2 rounded-md border border-border hover:bg-accent transition-colors"
+                    aria-label="Toggle theme">
+                    <svg id="theme-icon-light" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <svg id="theme-icon-dark" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+
+                <!-- Language Select -->
+                <select id="language-select"
+                    class="bg-background border border-border rounded-md px-3 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-ring cursor-pointer"
+                    aria-label="Select destination language">
+                    <option value="">Select Language</option>
+                </select>
+            </div>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="relative mb-4">
+            <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="search" id="search-input"
+                class="w-full bg-background border border-border rounded-md pl-10 pr-4 py-2.5 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
+                placeholder="Search phrases..." aria-label="Search phrases">
+        </div>
+
+        <!-- Categories -->
+        <nav class="flex gap-1 mb-6 overflow-x-auto pb-2 scrollbar-hide" id="categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="Food">Food</button>
+            <button class="category-btn" data-category="Emergency">Emergency</button>
+            <button class="category-btn" data-category="Directions">Directions</button>
+            <button class="category-btn" data-category="Basics">Basics</button>
+            <button class="category-btn" data-category="Shopping">Shopping</button>
+        </nav>
+
+        <!-- Cards Container -->
+        <main class="space-y-3" id="cards-container">
+            <div class="empty-state text-center py-12 text-muted-foreground">
+                <p>Select a language to get started</p>
+            </div>
+        </main>
+
+        <!-- Show Mode Overlay -->
+        <div id="show-mode-overlay"
+            class="fixed inset-0 bg-background z-50 flex flex-col items-center justify-center p-6 hidden">
+            <button id="close-show-mode"
+                class="absolute top-4 right-4 p-3 rounded-full border border-border hover:bg-accent transition-colors"
+                aria-label="Close show mode">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="text-center">
+                <p id="show-mode-text" class="text-5xl sm:text-7xl font-bold text-cyan-400 mb-4"></p>
+                <p id="show-mode-phonetic" class="text-2xl sm:text-3xl text-amber-400 italic"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
